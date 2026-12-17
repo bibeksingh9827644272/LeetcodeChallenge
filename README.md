@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/bibeksingh9827644272/LeetcodeChallenge/tree/master/0079-word-search) |
+| [0099-recover-binary-search-tree](https://github.com/bibeksingh9827644272/LeetcodeChallenge/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/bibeksingh9827644272/LeetcodeChallenge/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/bibeksingh9827644272/LeetcodeChallenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/bibeksingh9827644272/LeetcodeChallenge/tree/master/0110-balanced-binary-tree) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0099-recover-binary-search-tree](https://github.com/bibeksingh9827644272/LeetcodeChallenge/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/bibeksingh9827644272/LeetcodeChallenge/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/bibeksingh9827644272/LeetcodeChallenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/bibeksingh9827644272/LeetcodeChallenge/tree/master/0110-balanced-binary-tree) |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0099-recover-binary-search-tree](https://github.com/bibeksingh9827644272/LeetcodeChallenge/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/bibeksingh9827644272/LeetcodeChallenge/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/bibeksingh9827644272/LeetcodeChallenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/bibeksingh9827644272/LeetcodeChallenge/tree/master/0110-balanced-binary-tree) |
@@ -281,4 +284,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/bibeksingh9827644272/LeetcodeChallenge/tree/master/0023-merge-k-sorted-lists) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0099-recover-binary-search-tree](https://github.com/bibeksingh9827644272/LeetcodeChallenge/tree/master/0099-recover-binary-search-tree) |
 <!---LeetCode Topics End-->
