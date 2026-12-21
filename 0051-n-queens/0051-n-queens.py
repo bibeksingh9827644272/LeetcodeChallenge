@@ -1,46 +1,32 @@
-class Solution:
-    def solveNQueens(self, n):
-        result = []
 
+class Solution:
+    def solveNQueens(self, n: int) -> list[list[str]]:
+        ans = []
         board = [["."] * n for _ in range(n)]
 
-        cols = set()
-        diagonals1 = set()  # row - col
-        diagonals2 = set()  # row + col
+        col = [False] * n
+        diag1 = [False] * (2 * n - 1)
+        diag2 = [False] * (2 * n - 1)
 
-        def backtrack(row):
-            # All queens are placed
+        def solve(row):
             if row == n:
-                result.append(["".join(r) for r in board])
+                ans.append(["".join(r) for r in board])
                 return
 
-            for col in range(n):
+            for c in range(n):
+                d1 = row - c + n - 1
+                d2 = row + c
 
-                # Check if column or diagonal is occupied
-                if col in cols:
+                if col[c] or diag1[d1] or diag2[d2]:
                     continue
 
-                if row - col in diagonals1:
-                    continue
+                board[row][c] = "Q"
+                col[c] = diag1[d1] = diag2[d2] = True
 
-                if row + col in diagonals2:
-                    continue
+                solve(row + 1)
 
-                # Place queen
-                board[row][col] = "Q"
-                cols.add(col)
-                diagonals1.add(row - col)
-                diagonals2.add(row + col)
+                board[row][c] = "."
+                col[c] = diag1[d1] = diag2[d2] = False
 
-                # Move to next row
-                backtrack(row + 1)
-
-                # Undo
-                board[row][col] = "."
-                cols.remove(col)
-                diagonals1.remove(row - col)
-                diagonals2.remove(row + col)
-
-        backtrack(0)
-
-        return result
+        solve(0)
+        return ans
